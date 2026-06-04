@@ -1,0 +1,24 @@
+{
+    "name": "Kan2nist.VfxFlipbookBaker.VfxGraph.Editor",
+    "rootNamespace": "Kan2nist.VfxFlipbookBaker.Editor",
+    "references": [
+        "Kan2nist.VfxFlipbookBaker.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.visualeffectgraph",
+            "expression": "",
+            "define": "VFXBAKER_VFXGRAPH"
+        }
+    ],
+    "noEngineReferences": false
+}

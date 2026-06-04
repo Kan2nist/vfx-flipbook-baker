@@ -1,0 +1,21 @@
+{
+  "name": "com.kan2nist.vfx-flipbook-baker",
+  "version": "0.1.0",
+  "displayName": "VFX Flipbook Baker",
+  "description": "Editor tool that bakes a custom Unity VFX (Particle System / VFX Graph) into a single transparent PNG sprite-sheet (flipbook) via deterministic time-sampling. For converting 3D VFX into 2D sprites for another project.",
+  "unity": "2022.3",
+  "keywords": [
+    "vfx",
+    "particles",
+    "flipbook",
+    "sprite-sheet",
+    "editor",
+    "baking",
+    "2d"
+  ],
+  "author": {
+    "name": "Kan2nist"
+  },
+  "documentationUrl": "https://github.com/Kan2nist/vfx-flipbook-baker",
+  "license": "MIT"
+}
